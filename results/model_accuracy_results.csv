@@ -1,0 +1,5 @@
+Model,Cross Validation Accuracy,Test Accuracy
+Logistic Regression,84.64,83.33
+SVM,84.82,83.33
+Decision Tree,87.68,83.33
+KNN,84.82,83.33
