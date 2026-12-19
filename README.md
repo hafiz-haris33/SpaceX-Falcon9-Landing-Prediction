@@ -16,6 +16,8 @@ Successful first-stage recovery allows SpaceX to reuse rocket boosters, potentia
 
 This project covers the complete data science lifecycle, including data collection, data wrangling, exploratory data analysis, interactive visualization, feature engineering, and machine learning classification.
 
+**Key Result:** Compared four machine learning classifiers using 90 historical Falcon 9 launches. All four achieved 83.33% test accuracy (15/18), with the Decision Tree achieving the highest mean cross-validation accuracy of 87.68%.
+
 ## Project Objectives
 
 - Collect and prepare historical SpaceX launch data.
